@@ -259,15 +259,25 @@
             </div>
         </section>
 
-        <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+        <section class="section section-alt" id="projects" aria-label="Projects">
             <div class="container reveal">
                 <div class="projects-head">
                     <p class="eyebrow">04 / Projects</p>
-                    <h2 id="projects-title">Academic &amp; Personal Projects</h2>
-                    <p class="section-lede">Projects from university and my own time, with demo videos and source code.</p>
+                    <h2 id="personal-projects-title">Personal Projects</h2>
+                    <p class="section-lede">Independent projects built outside of work, exploring artificial intelligence, cloud computing and workflow automation.</p>
                 </div>
 
-                <div class="filters" role="group" aria-label="Filter projects">
+                <ul class="project-grid project-grid-featured" data-projects="personal" aria-labelledby="personal-projects-title"></ul>
+                <noscript>
+                    <p class="section-lede">Project demos are available on my <a href="https://www.linkedin.com/in/derek-q/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>.</p>
+                </noscript>
+
+                <div class="projects-head projects-head-earlier">
+                    <h2 id="earlier-projects-title">Earlier Projects</h2>
+                    <p class="section-lede">A selection of projects developed during my university studies, exploring software development and fundamental engineering concepts.</p>
+                </div>
+
+                <div class="filters" role="group" aria-label="Filter earlier projects">
                     <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
                     <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; Computer Vision</button>
                     <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
@@ -275,7 +285,7 @@
                     <button type="button" class="filter" data-filter="desktop" aria-pressed="false">Desktop &amp; Games</button>
                 </div>
 
-                <ul class="project-grid">
+                <ul class="project-grid" data-projects="earlier" data-filter-grid aria-labelledby="earlier-projects-title">
                     <li class="project" data-category="ai">
                         <div class="project-media">
                             <picture>
@@ -590,6 +600,7 @@
         </div>
     </footer>
 
+    <script src="assets/js/projects.js" defer></script>
     <script src="assets/js/site.js" defer></script>
 </body>
 </html>
