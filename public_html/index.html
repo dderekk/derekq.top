@@ -1,1000 +1,583 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-AU" class="no-js">
 <head>
-	<meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="This is Derek Qiu Portfolio">
-    <meta name="author" content="Derek">
-    <title>Derek Qiu Web</title>
-    <link rel="icon" href="./assets/imgs/avatar.jpg" type="image/x-icon">
-    <!-- font icons -->
-    <link rel="stylesheet" href="assets/vendors/themify-icons/css/themify-icons.css">
-    <!-- Bootstrap + JohnDoe main styles -->
-	<link rel="stylesheet" href="assets/css/johndoe.css">
-    <!-- Animate.css -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-    <!-- AOS CSS -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
-</head>
-<body data-spy="scroll" data-target=".navbar" data-offset="40" id="home">
-     
-    <a href="WIL.html" class="btn btn-primary btn-component" data-spy="affix" data-offset-top="600"><i class="ti-shift-left-alt"></i>WIL Placement</a>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Derek Qiu | Backend Engineer | AWS &amp; AI Integration | Gold Coast</title>
+    <meta name="description" content="Derek Qiu is a Gold Coast-based backend engineer building serverless APIs on AWS with Python and Node.js, including authentication, Stripe subscriptions and AI-assisted video workflows.">
+    <meta name="author" content="Derek Qiu">
+    <link rel="canonical" href="https://www.derekq.top/">
+    <meta name="theme-color" content="#0f3d3e">
 
-    
-    <header class="header">
-        <div class="container">
-            <ul class="social-icons pt-3" data-aos="fade-down">
-                <li class="social-item"><a class="social-link text-light" href="https://www.linkedin.com/in/derek-q/" target="_blank" rel="noopener noreferrer"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" href="https://www.instagram.com/derekqjj/" target="_blank" rel="noopener noreferrer"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" href="https://github.com/dderekk" target="_blank" rel="noopener noreferrer"><i class="ti-github" aria-hidden="true"></i></a></li>
-                <li class="social-item"><a class="social-link text-light" href="./assets/src/wechat_AddMe.png" target="_blank" rel="noopener noreferrer"><img src="./assets/src/wechat-white.png" alt="Wechat" style="width:22px; height:22px;"></a></li>
-                <li class="social-item"><a class="social-link text-light" href="https://www.codewars.com/users/Derekqiu" target="_blank" rel="noopener noreferrer"><img src="./assets/src/codewars-white.png" alt="Codewars" style="width:20px; height:20px;"></a></li>
-            </ul>
-            <div class="header-content">
-                <h4 class="header-subtitle" >Hello, I am</h4>
-                <h1 class="header-title">Derek Qiu</h1>
-                <h6 class="header-mono">Full Stack Developer | Software Developer</h6>
-                <a href="./assets/src/DerekQiu_qiujjjj@gmail.com.pdf" target="_blank" rel="noopener noreferrer">
-                    <button class="btn btn-primary btn-rounded" data-aos="fade-left">
-                        <i class="ti-printer pr-2 "></i>Open Resume
-                    </button>
-                </a>
-            </div>
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Derek Qiu">
+    <meta property="og:title" content="Derek Qiu | Backend Engineer">
+    <meta property="og:description" content="Backend engineer on the Gold Coast building serverless APIs, AWS workflows, authentication, payments and AI-assisted media processing.">
+    <meta property="og:url" content="https://www.derekq.top/">
+    <meta property="og:image" content="https://www.derekq.top/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="628">
+    <meta property="og:locale" content="en_AU">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="preload" as="image" href="assets/img/derek-qiu.webp" type="image/webp">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script>document.documentElement.className = "js";</script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Derek Qiu",
+        "jobTitle": "Backend Engineer",
+        "url": "https://www.derekq.top/",
+        "image": "https://www.derekq.top/assets/img/derek-qiu.jpg",
+        "email": "mailto:qiujjjj@gmail.com",
+        "worksFor": { "@type": "Organization", "name": "Cinefly" },
+        "alumniOf": { "@type": "CollegeOrUniversity", "name": "Griffith University" },
+        "address": { "@type": "PostalAddress", "addressLocality": "Gold Coast", "addressRegion": "QLD", "addressCountry": "AU" },
+        "knowsAbout": ["Python", "Node.js", "AWS Lambda", "AWS Step Functions", "PostgreSQL", "REST APIs", "Amazon Cognito", "Stripe", "Generative AI"],
+        "sameAs": ["https://github.com/dderekk", "https://www.linkedin.com/in/derek-q/"]
+    }
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Derek Qiu, back to top">Derek Qiu</a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+                <span class="nav-toggle-bar" aria-hidden="true"></span>
+                <span class="sr-only">Menu</span>
+            </button>
+            <nav class="site-nav" id="site-nav" aria-label="Main">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
-    <nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white" data-spy="affix" data-offset-top="510">
-        <div class="container">
-            <button class="navbar-toggler ml-auto" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse mt-sm-20 navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav mr-auto">
-                    <li class="nav-item">
-                        <a href="#home" class="nav-link">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#about" class="nav-link">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#resume" class="nav-link">Skill</a>
-                    </li>
-                </ul>
-                <ul class="navbar-nav brand">
-                    <img src="assets/imgs/avatar.jpg" alt="" class="brand-img">
-                    <li class="brand-txt">
-                        <h5 class="brand-title">Derek Qiu</h5>
-                        <div class="brand-subtitle">Full Stack | Software Developer</div>
-                    </li>
-                </ul>
-                <ul class="navbar-nav ml-auto">
-                    <li class="nav-item">
-                        <a href="#portfolio" class="nav-link">Portfolio</a>
-                    </li>
-                    <li class="nav-item">
-                        <a href="#blog" class="nav-link">Article</a>
-                    </li>
-                    <li class="nav-item last-item">
-                        <a href="#contact" class="nav-link">Contact</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-    <div class="container-fluid">
-        <div id="about" class="row about-section">
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Who am I ?</h3>
-                <span class="line mb-5"></span>
-                <h5 class="mb-3">An International Master's Student in IT</h5>
-                <p class="mt-20">With a strong background in Python and JavaScript programming, high distinction academic achievements, and active participation in the coding club, I demonstrate a meticulous and conscientious approach towards tech excellence.</p>
-                <p class="mt-20">I bring a strong work ethic, teamwork prowess, and a problem-solving mindset to the table, ready to take on challenging tech scenarios. Open to various work arrangements, I'm excited to explore potential collaborations!</p>
-                <a href="./assets/src/Academic Transcript.pdf" target="_blank" rel="noopener noreferrer">
-                    <button class="btn btn-outline-danger">
-                        <i class="icon-down-circled2 "></i>View Transcript
-                    </button>
-                </a>
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">Personal Info</h3>
-                <span class="line mb-5"></span>
-                <ul class="mt40 info list-unstyled">
-                    <li><span>Gender</span> : Male</li>
-                    <li><span>Email</span> : Qiujjjj@gmail.com</li>
-                    <li><span>Phone</span> : + (61) 420-711-777</li>
-                    <li><span>Visa</span> : Student visa subclass 500 </li>
-                    <li><span>Address</span> :  Camp Hill, brisbane QLD 4152</li>
-                </ul>
-                <ul class="social-icons pt-3">
-                    <li class="social-item"><a class="social-link" href="https://www.linkedin.com/in/derek-q/" target="_blank" rel="noopener noreferrer"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" href="https://www.instagram.com/derekqjj/" target="_blank" rel="noopener noreferrer"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link" href="https://github.com/dderekk" target="_blank" rel="noopener noreferrer"><i class="ti-github" aria-hidden="true"></i></a></li>
-                    <li class="social-item"><a class="social-link text-light" href="./assets/src/wechat_AddMe.png" target="_blank" rel="noopener noreferrer"><img src="./assets/src/wechat-pink.png" alt="Wechat" style="width:22px; height:22px;"></a></li>
-                    <li class="social-item"><a class="social-link" href="https://www.codewars.com/users/Derekqiu" target="_blank" rel="noopener noreferrer"><img src="./assets/src/codewars-pink.png" alt="Codewars" style="width:20px; height:20px;"></a></li>
-                </ul>  
-            </div>
-            <div class="col-lg-4 about-card">
-                <h3 class="font-weight-light">My Expertise</h3>
-                <span class="line mb-5"></span>
-                
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-widget icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Web Development</h6>
-                        <p class="subtitle">Creating responsive web applications using modern frameworks and technologies, proficient in HTML, CSS, JavaScript, and PHP.</p>
-                        <hr>
-                    </div>
-                </div>
-            
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-paint-bucket icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>App Development</h6>
-                        <p class="subtitle">Developing cross-platform mobile apps with React Native, focusing on performance and user experience.</p>
-                        <hr>
-                    </div>
-                </div>
-            
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-stats-up icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>Software Development</h6>
-                        <p class="subtitle">Building scalable and maintainable software solutions with Python and Java.</p>
-                        <hr>
-                    </div>
-                </div>
-            
-                <div class="row">
-                    <div class="col-1 text-danger pt-1"><i class="ti-cloud icon-lg"></i></div>
-                    <div class="col-10 ml-auto mr-3">
-                        <h6>AWS & Cloud Computing</h6>
-                        <p class="subtitle">Skilled in deploying cloud-based solutions using AWS services, including Lambda, S3, OpenSearch, and API Gateway. Experience in serverless architecture and handling large-scale data processing systems.</p>
-                        <hr>
-                    </div>
-                </div>
-            
-            </div>            
-        </div>
-    </div>
 
-    <!--Resume Section-->
-    <section class="section" id="resume">
-        <div class="container">
-            <h2 class="mb-5"><span class="text-danger">My</span> Technical Info</h2>
-            <div class="row">
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="mt-2">
-                                <h4>Programming Language</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Python</h6>
-                            <p style="color: #980000;">Years of experience: 2018 - present</p>
-                            <p class="subtitle">Python was the first coding language I learned and I have been using it ever since. Whether it is designing applications, programming machines, or participating in competitions, I primarily use Python as my foundational language. I am proficient in applying various algorithms using Python.</p>
-                            <hr>
-                            <h6 class="title text-danger">JavaScript</h6>
-                            <p style="color: #980000;">Years of experience: 2024 - present</p>
-                            <p class="subtitle">I started learning JavaScript independently in early 2024, covering the basics. In Trimester 1, I furthered my knowledge through in-depth and systematic study at school. I can independently develop applications using JavaScript. Due to market demand, I am currently focusing on mastering JavaScript.</p>
-                            <hr>
-                            <h6 class="title text-danger">C</h6>
-                            <p style="color: #980000;">Years of experience: 2024 - present</p>
-                            <p class="subtitle">I teach basic C programming as part of the Mathematics for Computer Science course at Griffith University. I guide students in applying C to solve real-world problems, reinforcing both programming and mathematical skills.</p>
-                            <hr>
-                            <h6 class="title text-danger">PHP</h6>
-                            <p style="color: #980000;">Years of experience: 2023 - 2024</p>
-                            <p class="subtitle">In Trimester 2 of 2023, I learned basic PHP knowledge at school and combined it with the Laravel framework, CSS3 and HTML5 to create web applications.</p>
-                            <hr>
-                            <h6 class="title text-danger">Java</h6>
-                            <p style="color: #980000;">Years of experience: 2022 - 2023</p>
-                            <p class="subtitle">Self-learning Java in 2022, and I developed a simple puzzle application to solidify my knowledge.</p>
-                        </div>                        
+    <main id="main">
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <h1 id="hero-title">Derek Qiu</h1>
+                    <p class="hero-role"><span class="term">Backend Engineer</span> <span class="sep" aria-hidden="true">|</span> <span class="term">AWS</span> <span class="sep" aria-hidden="true">|</span> <span class="term">AI Integration</span></p>
+                    <p class="hero-location">
+                        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+                        Gold Coast, QLD, Australia
+                    </p>
+                    <p class="hero-intro">I build serverless backend services for a video platform, including APIs, AWS workflows, authentication, payments and AI-assisted media processing.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="assets/docs/Derek_Qiu_Resume.pdf" download>
+                            <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                            Download Resume
+                        </a>
+                        <a class="button button-secondary" href="#projects">View Projects</a>
+                        <a class="button button-secondary" href="#contact">Contact Me</a>
                     </div>
                 </div>
-                <div class="col-md-6 col-lg-4">
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="mt-2">
-                                <h4>Education & Courses</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h6 class="title text-danger">Master of IT</h6>
-                            <h6 class="title text-danger">(Software Development)</h6>
-                            <P>Griffith University (Expected completion - 2024)</P>
-                            <hr>
-                            <p style="color: #980000;">**Note: Click Title to View Details**</P>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=137728" target="_blank">Mobile Device Software Development - 7421ICT</a></strong></P>
-                            <P class="subtitle">Developed mobile applications using JavaScript and React-Native, with CSS and HTTP integrations.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=132849" target="_blank">Database Design - 7003ICT</a></strong></P>
-                            <P class="subtitle">Applied advanced design principles in creating robust databases for web applications.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=135636" target="_blank">Web Design - 7005ICT</a></strong></P>
-                            <P class="subtitle">Developed full-stack web projects using PHP and Laravel, with CSS and HTTP integrations.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=141351" target="_blank">Data Mining 7031ICT</a></strong></P>
-                            <P class="subtitle">Applied machine learning and statistical methods to real-world datasets like time-series and social media data.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=141368" target="_blank">Software Technologies 7810ICT</a></strong></P>
-                            <P class="subtitle">Key focus areas include scripting for automation, data handling, and application of version control systems to enhance code reusability and collaboration.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=135633" target="_blank">Principles of Software Engineering - 7805ICT</a></strong></P>
-                            <P class="subtitle">Created an AI-enhanced Tetris game using Python, demonstrating algorithmic problem-solving.</P>
-                            <hr>
-                            <P><strong><a href="https://courseprofile.secure.griffith.edu.au/student_section_loader.php?section=1&profileId=135650" target="_blank">Systems Development - 7002ICT</a></strong></P>
-                            <P class="subtitle">Utilized systems analysis and design methodologies in IT systems development.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4">
-                    <div class="card">
-                        <div class="card-header">
-                             <div class="mt-2">
-                                 <h4>Award</h4>
-                                 <span class="line"></span>  
-                             </div>
-                         </div>
-                         <div class="card-body">
-                            <P><a href="./assets/src/1stWestpac.jpg" target="_blank" rel="noopener noreferrer">
-                                1st Place – Westpac Innovation and Coding Competition – 2024
-                            </a></P>
-                            <P><a href="./assets/src/ICPC.jpg" target="_blank" rel="noopener noreferrer">
-                                3rd Place – International Collegiate Programming Contest (ICPC) Level B – 2024
-                            </a></P>
-                            <P><a href="./assets/src/Healthbiz.jpg" target="_blank" rel="noopener noreferrer">
-                                Best Presentation Award – Healthbiz Data Hack Competition – 2024
-                            </a></P>
-                            <P><a href="./assets/src/Derek Qiu_STEM_G.pdf" target="_blank" rel="noopener noreferrer">
-                                Griffith STEM Professionals Award – 2024
-                            </a></P>
-                            <P><a href="./assets/src/1stofCodingClub.png" target="_blank" rel="noopener noreferrer">
-                                1st Place – Coding Club Competition – 2023
-                            </a></P>
-                             <P><a href="https://www.credly.com/badges/7362f8cb-8239-4376-95c6-389812a44b31/linked_in?t=sa7jcv" target="_blank" rel="noopener noreferrer">
-                                Griffith Award for Academic Excellence – 2023
-                             </a></P>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Technical Skills</h4>
-                                <span class="line"></span>
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                            <div class="skills-container">
-                                <div class="skill-item">HTML5</div>
-                                <div class="skill-item">CSS3</div>
-                                <div class="skill-item">SQL</div>
-                                <div class="skill-item">R</div>
-                                <div class="skill-item">Git & GitHub</div>
-                                <div class="skill-item">AWS</div>
-                                <div class="skill-item">React</div>
-                                <div class="skill-item">Computer Vision</div>
-                                <div class="skill-item">React Native</div>
-                                <div class="skill-item">Bootstrap</div>
-                                <div class="skill-item">Laravel</div>
-                                <div class="skill-item">Pycharm</div>
-                                <div class="skill-item">VScode</div>
-                                <div class="skill-item">Rstudio</div>
-                                <div class="skill-item">Android Studio</div>
-                                <div class="skill-item">IDEA</div>
-                                <div class="skill-item">Matlab</div>
-                                <div class="skill-item">Inventor</div>
-                                <div class="skill-item">3D Unity</div>
-                                <!-- 继续添加其他技能项 -->
-                            </div>
-                        </div>
-                    </div>
-                    <!--<div class="card">
-                        <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Professional Skills</h4>
-                                <span class="line"></span>
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                            <div class="skills-container">
-                                <div class="skill-item">Communication Skills</div>
-                                <div class="skill-item">Self-drivern</div>
-                                <div class="skill-item">Quick Learner</div>
-                                <div class="skill-item">Teamwork Skills</div>
-                                <div class="skill-item">Time Management</div>
-                                <div class="skill-item">Adaptability</div>
-                                <div class="skill-item">Problem-Solving</div>
-                                <div class="skill-item">Critical Thinking</div>
-                                <div class="skill-item">Creativity</div>
-                                <div class="skill-item">Emotional Intelligence</div>
-                            </div>
-                        </div>
-                    </div> -->
-                    <div class="card">
-                       <div class="card-header">
-                            <div class="pull-left">
-                                <h4 class="mt-2">Languages</h4>
-                                <span class="line"></span>  
-                            </div>
-                        </div>
-                        <div class="card-body pb-2">
-                            <div class="skills-container">
-                                <div class="skill-item">English</div>
-                                <div class="skill-item">Chinese</div>
-                                <div class="skill-item">Japanes</div>
-                            </div>
-                        </div>
-                    </div>
+                <div class="hero-photo">
+                    <picture>
+                        <source srcset="assets/img/derek-qiu.webp" type="image/webp">
+                        <img src="assets/img/derek-qiu.jpg" width="683" height="1024" alt="Derek Qiu seated at a desk with a laptop in an office" fetchpriority="high">
+                    </picture>
                 </div>
             </div>
-        </div>
-    </section>
 
-    <section class="section bg-dark text-center">
-        <div class="container">
-            <div class="row text-center">
-                <div class="col-md-6 col-lg-3">
-                    <div class="row ">
-                        <div class="col-5 text-right text-light border-right py-3">
-                            <div class="m-auto"><i class="ti-time icon-xl"></i></div>
-                        </div>
-                        <div class="col-7 text-left py-3">
-                            <h1 class="text-danger font-weight-bold font40">4</h1>
-                            <p class="text-light mb-1">Years Coding</p>
-                        </div>
+            <div class="container">
+                <dl class="facts">
+                    <div>
+                        <dt>Current role</dt>
+                        <dd>Backend Engineer, Cinefly</dd>
                     </div>
+                    <div>
+                        <dt>Commercial experience</dt>
+                        <dd>Since July 2024</dd>
+                    </div>
+                    <div>
+                        <dt>Core stack</dt>
+                        <dd>Python, Node.js, AWS, PostgreSQL</dd>
+                    </div>
+                    <div>
+                        <dt>Work rights</dt>
+                        <dd>Full working rights in Australia</dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="section" id="about" aria-labelledby="about-title">
+            <div class="container section-grid reveal">
+                <div class="section-head">
+                    <h2 id="about-title">About Me</h2>
                 </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="row">
-                        <div class="col-5 text-right text-light border-right py-3">
-                            <div class="m-auto"><i class="ti-face-smile icon-xl"></i></div>
-                        </div>
-                        <div class="col-7 text-left py-3">
-                            <h1 class="text-danger font-weight-bold font40">1K</h1>
-                            <p class="text-light mb-1">Bugs Fixed</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="row">
-                        <div class="col-5 text-right text-light border-right py-3">
-                            <div class="m-auto"><i class="ti-layers-alt icon-xl"></i></div>
-                        </div>
-                        <div class="col-7 text-left py-3">
-                            <h1 class="text-danger font-weight-bold font40">15</h1>
-                            <p class="text-light mb-1">Projects Finished</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="row">
-                        <div class="col-5 text-right text-light border-right py-3">
-                            <div class="m-auto"><i class="ti-medall-alt icon-xl"></i></div>
-                        </div>
-                        <div class="col-7 text-left py-3">
-                            <h1 class="text-danger font-weight-bold font40">6.9</h1>
-                            <p class="text-light mb-1">Grade Point Average</p>
-                        </div>
-                    </div>
+                <div class="section-body prose">
+                    <p>I am a backend engineer based on the Gold Coast. I joined Cinefly as an intern in July 2024 and have worked there full-time since November 2024. My work covers Python and Node.js services on AWS, PostgreSQL data design, Amazon Cognito authentication, Stripe subscriptions and AI-assisted video workflows.</p>
+                    <p>I focus on backend behaviour that is clear and dependable: APIs that let users change one part of their work without redoing the rest, data rules that keep records consistent, and issues that are traced to a specific cause before they are fixed.</p>
+                    <p>I hold a Master of Information Technology (Software Development) from Griffith University and have completed a Professional Year Program.</p>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section" id="service">
-        <div class="container">
-            <h2 class="mb-5 pb-4"><span class="text-danger">My</span> Professional Skill</h2>
-            <div class="row">
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="800">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-comment-alt text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Communication Skills</h5>
-                            <P class="subtitle">Effective communicator with experience in presenting complex technical information clearly to diverse audiences. Developed through academic presentations and team collaborations.</P>
-                        </div>
-                    </div>
+        <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+            <div class="container section-grid reveal">
+                <div class="section-head">
+                    <h2 id="experience-title">Work Experience</h2>
                 </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1300">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-write text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Self-driven</h5>
-                            <P class="subtitle">Highly motivated and able to work independently, consistently setting and achieving personal and professional goals. Demonstrated through self-directed learning and project completion.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1100">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-package text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Creativity</h5>
-                            <P class="subtitle">Creative thinker, always seeking innovative solutions and improvements. Demonstrated through unique project designs and developing user-friendly applications.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1300">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-vector text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Teamwork Skills</h5>
-                            <P class="subtitle">Proven ability to work effectively in team settings, fostering a collaborative environment. Gained through group projects and participating in coding competitions.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1000">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-alarm-clock text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Time Management</h5>
-                            <P class="subtitle">Efficient in managing time and prioritizing tasks to meet deadlines. Perfected through balancing academic responsibilities and extracurricular activities.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1300">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-support text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Problem-Solving</h5>
-                            <P class="subtitle">Strong problem-solving skills, capable of analyzing issues and finding effective solutions. Enhanced through algorithmic problem-solving in ICPC competitions.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1300">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-pin-alt text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Adaptability</h5>
-                            <P class="subtitle">Flexible and open to new challenges, able to adjust to changing environments and requirements. Developed through working on diverse projects and adapting to new tools and frameworks.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="1000">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-thought text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Critical Thinking</h5>
-                            <P class="subtitle">Ability to think critically and evaluate information systematically. Cultivated through academic research and case study analysis.</P>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-6" data-aos="zoom-in" data-aos-delay="900">
-                    <div class="card mb-5">
-                       <div class="card-header has-icon">
-                            <i class="ti-stats-up text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Quick Learner</h5>
-                            <P class="subtitle">Able to rapidly acquire new skills and knowledge, proven by quickly mastering new programming languages and technologies in various projects.</P>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section class="section bg-light" id="work-experience">
-        <div class="container">
-            <h2 class="mb-5 pb-4"><span class="text-danger">My</span> Work Experience</h2>
-            <div class="row">
-                <!-- Cinefly Experience -->
-                <div class="col-md-6 col-sm-6" data-aos="fade-right">
-                    <div class="card mb-5">
-                        <div class="card-header has-icon">
-                            <i class="ti-briefcase text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Back-end Developer Intern</h5>
-                            <p class="subtitle">Cinefly · Remote</p>
-                            <p>Jul 2024 - Present · 3 months</p>
-                            <p>Gold Coast, Queensland, Australia</p>
-                            <p>At Cinefly, I am actively contributing to AI-driven and cloud-based solutions that optimize video content search functionality and enhance platform reliability. My role includes developing and refining backend infrastructure to support scalable systems.</p>
-                            <p><strong>Key Contributions:</strong></p>
-                            <ul>
-                                <li>Developed serverless applications using AWS Lambda to improve performance efficiency.</li>
-                                <li>Enhanced back-end operations with Amazon EC2, optimizing system scalability and reliability.</li>
-                                <li>Integrated AI solutions into the platform to automate video indexing and search operations.</li>
+                <div class="section-body">
+                    <article class="role">
+                        <header class="role-header">
+                            <div>
+                                <h3>Backend Engineer</h3>
+                                <p class="role-org">Cinefly <span aria-hidden="true">·</span> Gold Coast, QLD</p>
+                            </div>
+                            <ul class="role-dates">
+                                <li><span>Full-time</span> Nov 2024 – Present</li>
+                                <li><span>Internship</span> Jul 2024 – Oct 2024</li>
                             </ul>
-                            <p><strong>Skills:</strong> Amazon Web Services (AWS), AWS Lambda, Performance Optimization, Back-end Operations, Amazon EC2, Node.js, Python, MongoDB, Software Infrastructure, Artificial Intelligence</p>
+                        </header>
+                        <p class="role-summary">Backend development for an AI-assisted video production platform, across serverless APIs, data design, authentication and billing.</p>
+
+                        <div class="highlights">
+                            <div class="highlight">
+                                <h4>AI storyboard APIs</h4>
+                                <p>Developed APIs for creating and editing AI storyboards. Added shot-level updates so users can revise a single shot without regenerating the whole storyboard.</p>
+                            </div>
+                            <div class="highlight">
+                                <h4>Serverless workflows</h4>
+                                <p>Built Python and Node.js Lambda functions for video generation and social publishing, with AWS Step Functions coordinating storyboard and image processing.</p>
+                            </div>
+                            <div class="highlight">
+                                <h4>AI video analysis</h4>
+                                <p>Built a prototype that samples frames with FFmpeg and uses a vision model to compare filmed footage with a shooting brief.</p>
+                            </div>
+                            <div class="highlight">
+                                <h4>Data design</h4>
+                                <p>Designed PostgreSQL changes to separate personal and shared character libraries, with rules that keep active character names unique within each library.</p>
+                            </div>
+                            <div class="highlight">
+                                <h4>Subscriptions and payments</h4>
+                                <p>Implemented Stripe subscription logic for workspace seats, campaign discounts and prorated charges, and tested account provisioning from payment through to workspace access.</p>
+                            </div>
+                            <div class="highlight">
+                                <h4>Authentication</h4>
+                                <p>Updated the Amazon Cognito sign-in flow so names edited by users are kept across Google, Facebook and Apple login.</p>
+                            </div>
                         </div>
-                    </div>
-                </div>
-    
-                <!-- Griffith University Experience -->
-                <div class="col-md-6 col-sm-6" data-aos="fade-left">
-                    <div class="card mb-5">
-                        <div class="card-header has-icon">
-                            <i class="ti-blackboard text-danger" aria-hidden="true"></i>
-                        </div>
-                        <div class="card-body px-4 py-3">
-                            <h5 class="mb-3 card-title text-dark">Teaching Staff (Sessional Academic Tutor)</h5>
-                            <p class="subtitle">Griffith University · On-site</p>
-                            <p>Jul 2024 - Present · 3 months</p>
-                            <p>Gold Coast, Queensland, Australia</p>
-                            <p>As a sessional tutor, I lead workshops for two technical courses, guiding students through complex concepts and hands-on projects to build their proficiency in programming and data analysis.</p>
-                            <p><strong>Key Courses:</strong></p>
-                            <ul>
-                                <li><strong>Software Technologies (2810ICT/7810ICT):</strong> Led lessons on programming, version control, and software testing. Mentored students on a capstone project focused on data visualization, utilizing Python and data analysis libraries such as Pandas and Matplotlib.</li>
-                                <li><strong>Mathematics for Computer Science (1013ICT):</strong> Facilitated the learning of calculus, probability, and statistics, combining theoretical concepts with practical C programming applications to solve real-world problems.</li>
+
+                        <ul class="tags" aria-label="Technologies used at Cinefly">
+                            <li>Python</li>
+                            <li>Node.js</li>
+                            <li>AWS Lambda</li>
+                            <li>Step Functions</li>
+                            <li>API Gateway</li>
+                            <li>S3</li>
+                            <li>RDS / PostgreSQL</li>
+                            <li>Cognito</li>
+                            <li>Stripe</li>
+                            <li>FFmpeg</li>
+                            <li>Vision models</li>
+                        </ul>
+                    </article>
+
+                    <article class="role role-secondary">
+                        <header class="role-header">
+                            <div>
+                                <h3>Sessional Academic Tutor</h3>
+                                <p class="role-org">Griffith University <span aria-hidden="true">·</span> Gold Coast, QLD</p>
+                            </div>
+                            <ul class="role-dates">
+                                <li>Jul 2024 – Nov 2024</li>
                             </ul>
-                            <p><strong>Skills:</strong> Higher Education Teaching, C, Python, Software Development, Data Visualization, Student Mentoring, Mathematics</p>
+                        </header>
+                        <p class="role-summary">Taught programming and data visualisation workshops across two courses, Software Technologies and Mathematics for Computer Science, helping more than 100 students work through coding problems and mathematical concepts.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills" aria-labelledby="skills-title">
+            <div class="container section-grid reveal">
+                <div class="section-head">
+                    <h2 id="skills-title">Technical Skills</h2>
+                </div>
+                <div class="section-body">
+                    <dl class="skills">
+                        <div class="skill-row">
+                            <dt>Programming Languages</dt>
+                            <dd><ul><li>Python</li><li>JavaScript</li><li>SQL</li></ul></dd>
                         </div>
+                        <div class="skill-row">
+                            <dt>Backend Development</dt>
+                            <dd><ul><li>Node.js</li><li>REST APIs</li><li>Serverless functions</li></ul></dd>
+                        </div>
+                        <div class="skill-row">
+                            <dt>Cloud &amp; Infrastructure</dt>
+                            <dd><ul><li>AWS Lambda</li><li>API Gateway</li><li>Step Functions</li><li>S3</li><li>RDS</li><li>Cognito</li><li>DynamoDB</li></ul></dd>
+                        </div>
+                        <div class="skill-row">
+                            <dt>Databases</dt>
+                            <dd><ul><li>PostgreSQL</li><li>DynamoDB</li><li>OpenSearch</li></ul></dd>
+                        </div>
+                        <div class="skill-row">
+                            <dt>AI &amp; Machine Learning Integration</dt>
+                            <dd><ul><li>Generative AI workflows</li><li>Multimodal and vision models</li><li>FFmpeg media processing</li></ul></dd>
+                        </div>
+                        <div class="skill-row">
+                            <dt>APIs &amp; Third-party Integrations</dt>
+                            <dd><ul><li>Stripe</li><li>Amazon Cognito social login (Google, Facebook, Apple)</li><li>REST APIs</li></ul></dd>
+                        </div>
+                        <div class="skill-row">
+                            <dt>Development Tools</dt>
+                            <dd><ul><li>Git</li><li>GitHub Actions</li><li>Docker</li><li>Postman</li></ul></dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+            <div class="container reveal">
+                <div class="projects-head">
+                    <h2 id="projects-title">Academic &amp; Personal Projects</h2>
+                    <p class="section-lede">Projects from university and my own time, with demo videos and source code.</p>
+                </div>
+
+                <div class="filters" role="group" aria-label="Filter projects">
+                    <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" class="filter" data-filter="ai" aria-pressed="false">AI &amp; Computer Vision</button>
+                    <button type="button" class="filter" data-filter="web" aria-pressed="false">Web</button>
+                    <button type="button" class="filter" data-filter="mobile" aria-pressed="false">Mobile</button>
+                    <button type="button" class="filter" data-filter="desktop" aria-pressed="false">Desktop &amp; Games</button>
+                </div>
+
+                <ul class="project-grid">
+                    <li class="project" data-category="ai">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/westpac-hackathon.webp" type="image/webp">
+                                <img src="assets/imgs/AI-3.png" width="960" height="684" loading="lazy" alt="AI banking assistant avatar waiting for a response">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · Python, Flask, ChatGPT API, Text-to-Speech</p>
+                            <h3>Westpac Hackathon: AI Banking Assistant (Backend)</h3>
+                            <p>First place at the Westpac Innovation and Coding Competition, among more than 50 teams. I led the team and built the Python Flask server that connected the AI banking assistant to the user interface.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1MwyR2hHMg8CxCxg__WCFcqlGze4bg1dA/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://drive.google.com/file/d/1LHjekdO2AyATUGMrMELRN0MaC0zaNzGF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Project presentation<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="ai">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/linkedin-game-solver.webp" type="image/webp">
+                                <img src="assets/imgs/AI-2.png" width="960" height="640" loading="lazy" alt="LinkedIn Queens puzzle next to the solver's completed board">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · Python, OpenCV, Backtracking</p>
+                            <h3>LinkedIn Game Solver</h3>
+                            <p>Solves LinkedIn's Queens puzzle. The program captures the board from the screen, reads the coloured regions with OpenCV and finds a valid placement with a backtracking search.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1ZifgtEHxKJGOkXxAtodd5Iw2Jpeke7xa/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Linkedin-Game-Solver" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="ai">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/virtual-painter.webp" type="image/webp">
+                                <img src="assets/imgs/AI-1.png" width="960" height="665" loading="lazy" alt="Hand-tracked drawing on a webcam feed with a colour toolbar">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · Python, OpenCV, MediaPipe</p>
+                            <h3>Virtual Painter</h3>
+                            <p>Draw on screen with hand gestures. MediaPipe tracks the hand through a webcam, and finger positions are used to choose a colour, draw or erase.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/19UOOlhCEa41RkfZqEhwmTxT1dAs_I-w0/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Virtual-Painter" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="mobile">
+                        <div class="project-media is-portrait">
+                            <picture>
+                                <source srcset="assets/img/projects/dek-shop.webp" type="image/webp">
+                                <img src="assets/imgs/mob3.png" width="455" height="960" loading="lazy" alt="Dek Shop mobile app splash screen">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · JavaScript, React Native, REST API</p>
+                            <h3>Dek Shop</h3>
+                            <p>A mobile shopping app built with React Native that loads its product data from a server API.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1OPiX5yq8B2n4DFERByqL7YUkRv3DHZIV/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Dek-fake-store" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="mobile">
+                        <div class="project-media is-portrait">
+                            <picture>
+                                <source srcset="assets/img/projects/todo-list.webp" type="image/webp">
+                                <img src="assets/imgs/mob2.png" width="457" height="960" loading="lazy" alt="To-do list app showing completed and open tasks">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · JavaScript, React Native</p>
+                            <h3>To-do List</h3>
+                            <p>A mobile to-do app built with React Native. Users can add tasks with notes, mark them as done and delete them.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1zjC6eI3T_Z-0irpMwgkB4X2B-Obgh5Ab/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/TodoList" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="mobile">
+                        <div class="project-media is-portrait">
+                            <picture>
+                                <source srcset="assets/img/projects/tic-tac-toe.webp" type="image/webp">
+                                <img src="assets/imgs/mob1.png" width="448" height="960" loading="lazy" alt="Tic Tac Toe app showing a won game">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2024 · JavaScript, React Native</p>
+                            <h3>Tic Tac Toe</h3>
+                            <p>A mobile game built with React Native, with undo and redo, a new-game reset, and options to save and load a game.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1VTiQGxPEGnTvBQPuJX4dNKEg3OMPfoJY/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Tic-Tac-Toe" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="web">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/wil-allocation.webp" type="image/webp">
+                                <img src="assets/imgs/pro-4.png" width="960" height="540" loading="lazy" alt="Project list grouped by offering year and trimester">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2023 · PHP, Laravel, Bootstrap, JavaScript</p>
+                            <h3>WIL Project Allocation System</h3>
+                            <p>A Laravel web app for work-integrated learning projects. It lists projects by offering year and trimester, and lets signed-in students view and apply for them.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1nKtrBkglKOW6uxII9gYfM1LvC4g_iuL0/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/WIL-Project-Allocation-System" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="web">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/social-media.webp" type="image/webp">
+                                <img src="assets/imgs/pro-5.png" width="960" height="540" loading="lazy" alt="Social media web app with a post form and recent posts">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2023 · PHP, Laravel, SQLite</p>
+                            <h3>Social Media Web App</h3>
+                            <p>Built in a team of four: designed the SQLite database, implemented post management in Laravel and tested the application. The project was awarded 98%.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1dRJbJYmVGoxMteAgdZZWj7VFr9dhQFEe/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Social-Media-Web-Development" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="web">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/data-analysis-tool.webp" type="image/webp">
+                                <img src="assets/imgs/pro-2.png" width="960" height="526" loading="lazy" alt="Dashboard with a pie chart of accident severity">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2023 · Python, pandas, Dash, Plotly</p>
+                            <h3>Victorian Road Accident Analysis Tool</h3>
+                            <p>An interactive dashboard for exploring Victorian road accident data. Users choose an analysis type and date range, and the charts update with breakdowns such as severity and speed zone.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1Ytvt0o17Km9trHF5guYqoGOIx1vBliW2/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Victoria-State-Accident-Data-Analysis-Tool" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="desktop">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/tetris.webp" type="image/webp">
+                                <img src="assets/imgs/pro-1.1.png" width="960" height="928" loading="lazy" alt="Tetris game window with score and next block panel">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2023 · Python, Pygame</p>
+                            <h3>Tetris with AI Mode</h3>
+                            <p>A Tetris game written in Python with Pygame, including an AI mode that plays on its own. Built for a software engineering course and awarded a High Distinction.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/14ybH9KOUvCnTVlhYXn0QjbwqgMYfwKes/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Tetris-Game-Project" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+
+                    <li class="project" data-category="desktop">
+                        <div class="project-media">
+                            <picture>
+                                <source srcset="assets/img/projects/puzzle-game.webp" type="image/webp">
+                                <img src="assets/imgs/pro-3.png" width="960" height="880" loading="lazy" alt="Sliding picture puzzle with a move counter">
+                            </picture>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-meta">2022 · Java, Swing</p>
+                            <h3>Puzzle Game</h3>
+                            <p>A sliding picture puzzle written in Java with Swing, with a move counter.</p>
+                            <p class="project-links">
+                                <a href="https://drive.google.com/file/d/1DOly4wXxanUuXm97SxQfivf7Wq3OaCWE/view?usp=sharing" target="_blank" rel="noopener noreferrer">Watch demo<span class="sr-only"> (opens in a new tab)</span></a>
+                                <a href="https://github.com/dderekk/Puzzle-Game" target="_blank" rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="education" aria-labelledby="education-title">
+            <div class="container section-grid reveal">
+                <div class="section-head">
+                    <h2 id="education-title">Education &amp; Achievements</h2>
+                </div>
+                <div class="section-body edu-grid">
+                    <div>
+                        <h3 class="list-title">Education</h3>
+                        <ul class="entry-list">
+                            <li>
+                                <p class="entry-title">Master of Information Technology</p>
+                                <p class="entry-meta">Griffith University · 2024</p>
+                                <p>Software Development · GPA 6.9/7</p>
+                                <p class="entry-note">Coursework included Database Design, Web Development with PHP and Laravel, Mobile Device Software Development, Data Mining, Software Technologies, Principles of Software Engineering and Systems Development.</p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Bachelor's degree in Mechatronics Engineering</p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Professional Year Program</p>
+                                <p class="entry-meta">Performance Education, Brisbane · Aug 2025 – Aug 2026</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="list-title">Achievements</h3>
+                        <ul class="entry-list">
+                            <li>
+                                <p class="entry-title">First place, Westpac Innovation and Coding Competition</p>
+                                <p class="entry-meta">2024 · <a href="assets/src/1stWestpac.jpg" target="_blank" rel="noopener noreferrer">View photo<span class="sr-only"> (opens in a new tab)</span></a></p>
+                                <p>Led a team that placed first among more than 50 teams.</p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Third place, International Collegiate Programming Contest (ICPC), Level B</p>
+                                <p class="entry-meta">2024 · <a href="assets/src/ICPC.jpg" target="_blank" rel="noopener noreferrer">View photo<span class="sr-only"> (opens in a new tab)</span></a></p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Best Presentation Award, HealthBiz Data Hack</p>
+                                <p class="entry-meta">2024 · <a href="assets/src/Healthbiz.jpg" target="_blank" rel="noopener noreferrer">View photo<span class="sr-only"> (opens in a new tab)</span></a></p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Griffith STEM Professionals Award (ICT)</p>
+                                <p class="entry-meta">2024 · <a href="assets/src/Derek%20Qiu_STEM_G.pdf" target="_blank" rel="noopener noreferrer">View certificate<span class="sr-only"> (PDF, opens in a new tab)</span></a></p>
+                            </li>
+                            <li>
+                                <p class="entry-title">First place, Coding Club Competition</p>
+                                <p class="entry-meta">2023 · <a href="assets/src/1stofCodingClub.png" target="_blank" rel="noopener noreferrer">View certificate<span class="sr-only"> (opens in a new tab)</span></a></p>
+                            </li>
+                            <li>
+                                <p class="entry-title">Griffith Award for Academic Excellence</p>
+                                <p class="entry-meta">2023 · <a href="https://www.credly.com/badges/7362f8cb-8239-4376-95c6-389812a44b31/linked_in?t=sa7jcv" target="_blank" rel="noopener noreferrer">View badge<span class="sr-only"> (opens in a new tab)</span></a></p>
+                            </li>
+                        </ul>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    
-    <!-- Portfolio Section -->
-    <section class="section bg-custom-gray" id="portfolio">
-        <div class="container">
-            <h1 class="mb-3"><span class="text-danger">My</span> Portfolio</h1>
-            <div class="portfolio">
-                <div class="filters">
-                    <a href="#" data-filter=".new" class="active">
-                        All Project
-                    </a>
-                    <a href="#" data-filter=".advertising">
-                        Desktop App
-                    </a>
-                    <a href="#" data-filter=".branding">
-                        Mobile App
-                    </a>
-                    <a href="#" data-filter=".web">
-                        Web App
-                    </a>
-                    <a href="#" data-filter=".AI">
-                        AI Project
-                    </a>
+        <section class="section section-alt" id="contact" aria-labelledby="contact-title">
+            <div class="container section-grid reveal">
+                <div class="section-head">
+                    <h2 id="contact-title">Contact</h2>
                 </div>
-                <div class="portfolio-container">
-                    <div class="col-md-6 col-lg-4 new AI">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/AI-3.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/AI-3.png"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Hackathon Competition Project(backend part)</h6>
-                                    <p class="subtitle">Python flask + chatGPT API + Text-to-Speech<br>2024/7/9</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1MwyR2hHMg8CxCxg__WCFcqlGze4bg1dA/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://drive.google.com/file/d/1LHjekdO2AyATUGMrMELRN0MaC0zaNzGF/view?usp=sharing" class="btn btn-light" target="_blank" rel="noopener noreferrer">Project Presentation</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> 
-                    <div class="col-md-6 col-lg-4 new AI">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/AI-2.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/AI-2.png"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Linkedin Game Solver</h6>
-                                    <p class="subtitle">Python Computer Vision + backtracking algorithm<br>2024/6/20</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1ZifgtEHxKJGOkXxAtodd5Iw2Jpeke7xa/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Linkedin-Game-Solver" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> 
-                    <div class="col-md-6 col-lg-4 new AI">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/AI-1.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/AI-1.png"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Virtual Painter</h6>
-                                    <p class="subtitle">Python openCV+mediapipe<br>2024/6/10</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/19UOOlhCEa41RkfZqEhwmTxT1dAs_I-w0/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Virtual-Painter" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> 
-                    <div class="col-md-6 col-lg-4 branding new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/mob3.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Dek Shop</h6>
-                                    <p class="subtitle">JavaScript+React Native+Sever+API<br>2024/5/25</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1OPiX5yq8B2n4DFERByqL7YUkRv3DHZIV/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Dek-fake-store" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div> 
-                    <div class="col-md-6 col-lg-4 advertising new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/pro-1.1.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-1.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Tetris Game</h6>
-                                    <p class="subtitle">Python(Pygame)+Genetic Algorithm-based AI<br>2023/10/1</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/14ybH9KOUvCnTVlhYXn0QjbwqgMYfwKes/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Tetris-Game-Project" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>   
-                        </div>             
-                    </div>
-                    <div class="col-md-6 col-lg-4 branding new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/mob2.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">My ToDo List</h6>
-                                    <p class="subtitle">JavaScript+React Native<br>2024/4/20</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1zjC6eI3T_Z-0irpMwgkB4X2B-Obgh5Ab/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo </a>
-                                        <a href="https://github.com/dderekk/TodoList" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div>
-                    <div class="col-md-6 col-lg-4 web new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/pro-4.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-4.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">WIL Project Allocation System</h6>
-                                    <p class="subtitle">PHP(Laravel)+CSS3+Bootstrap+JS+HTML5<br>2023/9/20</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1nKtrBkglKOW6uxII9gYfM1LvC4g_iuL0/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/WIL-Project-Allocation-System" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div>
-                    <div class="col-md-6 col-lg-4 branding new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/mob1.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">  
-                           <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-3.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Tic Tac Toe</h6>
-                                    <p class="subtitle">JavaScript+React Native</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1VTiQGxPEGnTvBQPuJX4dNKEg3OMPfoJY/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Tic-Tac-Toe" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                     
-                    </div>
-                    <div class="col-md-6 col-lg-4 web new"> 
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/pro-5.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                               
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-1.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Social Media Web Development</h6>
-                                    <p class="subtitle">PHP(Laravel)+CSS3+HTML5<br>2023/8/19</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1dRJbJYmVGoxMteAgdZZWj7VFr9dhQFEe/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Social-Media-Web-Development" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>                                                       
-                    </div>                    
-                    <div class="col-md-6 col-lg-4 web new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/pro-2.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/web-2.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Data Analysis Tool</h6>
-                                    <p class="subtitle">Python(pandas+dash+plotly)<br>2023/9/23</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1Ytvt0o17Km9trHF5guYqoGOIx1vBliW2/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Victoria-State-Accident-Data-Analysis-Tool" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div> 
-                        </div>                         
-                    </div>
-                    <div class="col-md-6 col-lg-4 advertising new">
-                        <div class="portfolio-item">
-                            <img src="assets/imgs/pro-3.png" class="img-fluid" alt="Download free bootstrap 4 admin dashboard, free boootstrap 4 templates">                         
-                            <div class="content-holder">
-                                <a class="img-popup" href="assets/imgs/advertising-2.jpg"></a>
-                                <div class="text-holder">
-                                    <h6 class="title">Puzzle Game</h6>
-                                    <p class="subtitle">Java(javax)<br>2022/11/30</p>
-                                    <div class="button-holder">
-                                        <a href="https://drive.google.com/file/d/1DOly4wXxanUuXm97SxQfivf7Wq3OaCWE/view?usp=sharing" class="btn btn-info" target="_blank" rel="noopener noreferrer">Watch Demo</a>
-                                        <a href="https://github.com/dderekk/Puzzle-Game" class="btn btn-light" target="_blank" rel="noopener noreferrer">Open GitHub</a>
-                                    </div>
-                                </div>
-                            </div>    
-                        </div>              
-                    </div> 
-                </div> 
-            </div>  
-        </div>            
-    </section>
-    <!-- End of portfolio section -->
-
-    
-    
-    <!-- 
-    <section class="section bg-custom-gray" id="price">
-        <div class="container">
-            <h1 class="mb-5"><span class="text-danger">Packs</span> Pricing</h1>
-            <div class="row align-items-center">
-                <div class="col-md-6 col-lg-3">
-                    <div class="price-card text-center mb-4">
-                        <h3 class="price-card-title">Free</h3>
-                        <div class="price-card-cost">
-                            <sup class="ti-money"></sup>
-                            <span class="num">0</span>
-                            <span class="date">MO</span>
+                <div class="section-body contact-grid">
+                    <div>
+                        <p class="contact-lede">I am open to backend and software engineering opportunities in Australia. Email is the quickest way to reach me.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="assets/docs/Derek_Qiu_Resume.pdf" download>
+                                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                                Download Resume
+                            </a>
+                            <a class="button button-secondary" href="assets/docs/Derek_Qiu_CV.pdf" download>
+                                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+                                Download CV
+                            </a>
                         </div>
-                        <ul class="list">
-                            <li class="list-item">5 <span class="text-muted">Project</span></li>
-                            <li class="list-item">1GB <span class="text-muted">Storage</span></li>
-                            <li class="list-item"><span class="text-muted">No Domain</span></li>
-                            <li class="list-item">1 <span class="text-muted">User</span></li>
-                        </ul>
-                        <button class="btn btn-primary btn-rounded w-lg">Subscribe</button>
                     </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="price-card text-center mb-4">
-                        <h3 class="price-card-title">Basic</h3>
-                        <div class="price-card-cost">
-                            <sup class="ti-money"></sup>
-                            <span class="num">10</span>
-                            <span class="date">MO</span>
+                    <dl class="contact-list">
+                        <div>
+                            <dt>Email</dt>
+                            <dd><a href="mailto:qiujjjj@gmail.com">qiujjjj@gmail.com</a></dd>
                         </div>
-                        <ul class="list">
-                            <li class="list-item">50 <span class="text-muted">Project</span></li>
-                            <li class="list-item">10GB <span class="text-muted">Storage</span></li>
-                            <li class="list-item">1<span class="text-muted">Domain</span></li>
-                            <li class="list-item">5 <span class="text-muted">User</span></li>
-                        </ul>
-                        <button class="btn btn-primary btn-rounded w-lg">Subscribe</button>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="price-card text-center price-card-requried mb-4">
-                        <h3 class="price-card-title">Exclusive</h3>
-                        <div class="price-card-cost">
-                            <sup class="ti-money"></sup>
-                            <span class="num">25</span>
-                            <span class="date">MO</span>
+                        <div>
+                            <dt>LinkedIn</dt>
+                            <dd><a href="https://www.linkedin.com/in/derek-q/" target="_blank" rel="noopener noreferrer">linkedin.com/in/derek-q<span class="sr-only"> (opens in a new tab)</span></a></dd>
                         </div>
-                        <ul class="list">
-                            <li class="list-item">150 <span class="text-muted">Project</span></li>
-                            <li class="list-item">15GB <span class="text-muted">Storage</span></li>
-                            <li class="list-item">5<span class="text-muted"> Domain</span></li>
-                            <li class="list-item">15<span class="text-muted">User</span></li>
-                        </ul>
-                        <button class="btn btn-primary btn-rounded w-lg">Subscribe</button>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-3">
-                    <div class="price-card text-center mb-4">
-                        <h3 class="price-card-title">Pro</h3>
-                        <div class="price-card-cost">
-                            <sup class="ti-money"></sup>
-                            <span class="num">99</span>
-                            <span class="date">MO</span>
+                        <div>
+                            <dt>GitHub</dt>
+                            <dd><a href="https://github.com/dderekk" target="_blank" rel="noopener noreferrer">github.com/dderekk<span class="sr-only"> (opens in a new tab)</span></a></dd>
                         </div>
-                        <ul class="list">
-                            <li class="list-item">500 <span class="text-muted">Project</span></li>
-                            <li class="list-item">1000GB <span class="text-muted">Storage</span></li>
-                            <li class="list-item">10<span class="text-muted"> Domain</span></li>
-                            <li class="list-item">Unlimite<span class="text-muted">User</span></li>
-                        </ul>
-                        <button class="btn btn-primary btn-rounded w-lg">Subscribe</button>
-                    </div>
+                        <div>
+                            <dt>Location</dt>
+                            <dd>Gold Coast, QLD, Australia</dd>
+                        </div>
+                        <div>
+                            <dt>Work rights</dt>
+                            <dd>Full working rights in Australia</dd>
+                        </div>
+                    </dl>
                 </div>
             </div>
-        </div>
-    </section>
-    -->
+        </section>
+    </main>
 
-    <section class="section bg-dark py-5">
-        <div class="container text-center">
-            <h2 class="text-light mb-5 font-weight-normal">I Am Also Available For Research Job</h2>
-            <a class="btn bg-primary w-lg" href="#contact">Hire me</a>
-        </div>
-    </section>
-
-
-    <section class="section" id="blog">
-        <div class="container">
-            <h2 class="mb-5">Latest <span class="text-danger">Articles</span></h2>
-            <div class="row">
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="./assets/src/PowerBI.png" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">Enhance Lady Gaga's Social Media Influence - Data Analysis</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Derek Qiu</a>
-                            <a href="#"><i class="ti-file text-dark"></i> 69p </a>
-                        </p>
-                        
-                        <p>This report explores how to enhance Lady Gaga's influence on social media through big data analysis. By collecting and analyzing comments from YouTube videos "Poker Face" and "Alejandro," as well as a Reddit discussion thread, the study identifies the most influential users and key discussion themes. Utilizing machine learning techniques such as sentiment analysis, decision trees, and topic modeling, the author creates an interactive dashboard to display comment distribution and sentiment trends across different time periods and users, offering insights for optimizing promotional strategies.</p>
-
-                        <a href="./assets/src/Big Data and Social Media.pdf" target="_blank" rel="noopener noreferrer" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                        <a href="https://drive.google.com/file/d/1am0dVsJYYf0OxfVcK30qCha3ooIiaZ4Z/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="read-more">View Presentation <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-
-                <!-- blog-card -->
-                <div class="blog-card">
-                    <div class="img-holder">
-                        <img src="./assets/src/systemDeve1.png" alt="Download free bootstrap 4 landing page, free boootstrap 4 templates, Download free bootstrap 4.1 landing page, free boootstrap 4.1.1 templates, meyawo Landing page">
-                    </div>
-                    <div class="content-holder">
-                        <h6 class="title">LifeCare360 system - System Development</h6>
-
-                        <p class="post-details">
-                            <a href="#">By: Derek Qiu</a>
-                            <a href="#"><i class="ti-file text-dark"></i> 73p </a>
-                        </p>
-                        
-                        <p>The project addresses risks like system development uncertainties and data security by implementing strong security measures, comprehensive training, and clear communication strategies.</p>
-                        <p>LifeCare360 aims to boost brand awareness, increase customer loyalty, and provide a competitive edge in the healthcare industry with a comprehensive, user-friendly health management solution.</p>
-
-                        <a href="./assets/src/Systems Development.pdf" target="_blank" rel="noopener noreferrer" class="read-more">Read more <i class="ti-angle-double-right"></i></a>
-                    </div>
-                </div><!-- end of blog wrapper -->
-
-            </div>
-        </div>
-    </section>
-
-    <div class="section contact" id="contact">
-        <div class="container">
-            <div class="row">
-                <!--
-                <div class="col-lg-8">
-                    <div class="contact-form-card">
-                        <h4 class="contact-title">Send a message</h4>
-                        <form action="">
-                            <div class="form-group">
-                                <input  class="form-control" type="text" placeholder="Name *" required>
-                            </div>
-                            <div class="form-group">
-                                <input class="form-control" type="email" placeholder="Email *" required>
-                            </div>
-                            <div class="form-group">
-                                <textarea class="form-control" id=" placeholder="Message *" rows="7" required></textarea>
-                            </div>
-                            <div class="form-group ">
-                                <button type="submit" class="form-control btn btn-primary" >Send Message</button>
-                            </div>
-                        </form>
-                    </div>
-                </div>-->
-                    <div class="contact-info-card">
-                        <h1 class="contact-title">Get in touch</h1>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-mobile icon-md"></i>
-                            </div>
-                            <div class="col-10 ">
-                                <h6 class="d-inline">Phone : <br> <span class="text-muted">+ (61) 0420-711-777</span></h6>
-                            </div>
-                        </div>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-map-alt icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Address :<br> <span class="text-muted">Ernest st, Camp Hill, QLD 4152</span></h6>
-                            </div>
-                        </div>
-                        <div class="row mb-2">
-                            <div class="col-1 pt-1 mr-1">
-                                <i class="ti-envelope icon-md"></i>
-                            </div>
-                            <div class="col-10">
-                                <h6 class="d-inline">Email :<br> <span class="text-muted">Qiujjjj@gmail.com</span></h6>
-                            </div>
-                        </div>
-                        <ul class="social-icons pt-4 animate__animated animate__heartBeat animate__delay-2s animate__infinite">
-                            <li class="social-item"><a class="social-link text-dark" href="https://www.linkedin.com/in/derek-q/" target="_blank" rel="noopener noreferrer"><i class="ti-linkedin" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark" href="https://www.instagram.com/derekqjj/" target="_blank" rel="noopener noreferrer"><i class="ti-instagram" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-dark" href="https://github.com/dderekk" target="_blank" rel="noopener noreferrer"><i class="ti-github" aria-hidden="true"></i></a></li>
-                            <li class="social-item"><a class="social-link text-light" href="./assets/src/wechat_AddMe.png" target="_blank" rel="noopener noreferrer"><img src="./assets/src/wechat-black.png" alt="Wechat" style="width:22px; height:22px;"></a></li>
-                            <li class="social-item"><a class="social-link text-dark" href="https://www.codewars.com/users/Derekqiu" target="_blank" rel="noopener noreferrer"><img src="./assets/src/codewars-black.png" alt="Codewars" style="width:20px; height:20px;"></a></li>
-                        </ul> 
-                    </div>
-            </div>
-
-        </div>
-    </div>
-    <footer class="footer py-3">
-        <div class="container">
-            <p class="small mb-0 text-light">
-                &copy; <script>document.write(new Date().getFullYear())</script> Created By <span class="text-danger" title="Bootstrap 4 Themes and Dashboards">Derek Qiu</span>
-            </p>
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span data-year>2026</span> Derek Qiu</p>
+            <a href="#top">Back to top</a>
         </div>
     </footer>
 
-	<!-- core  -->
-    <script src="assets/vendors/jquery/jquery-3.4.1.js"></script>
-    <script src="assets/vendors/bootstrap/bootstrap.bundle.js"></script>
-
-    <!-- bootstrap 3 affix -->
-    <script src="assets/vendors/bootstrap/bootstrap.affix.js"></script>
-
-    <!-- Isotope  -->
-    <script src="assets/vendors/isotope/isotope.pkgd.js"></script>
-    
-    <!-- Google mpas -->
-    <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyCtme10pzgKSPeJVJrG1O3tjR6lk98o4w8&callback=initMap"></script>
-
-    <!-- JohnDoe js -->
-    <script src="assets/js/johndoe.js"></script>
-
-    <!-- AOS JavaScript -->
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script>
-        AOS.init();
-    </script>
-
+    <script src="assets/js/site.js" defer></script>
 </body>
 </html>
-
-<script>
-    window.fbAsyncInit = function() {
-      FB.init({
-        appId      : '{your-app-id}',
-        cookie     : true,
-        xfbml      : true,
-        version    : '{api-version}'
-      });
-        
-      FB.AppEvents.logPageView();   
-        
-    };
-  
-    (function(d, s, id){
-       var js, fjs = d.getElementsByTagName(s)[0];
-       if (d.getElementById(id)) {return;}
-       js = d.createElement(s); js.id = id;
-       js.src = "https://connect.facebook.net/en_US/sdk.js";
-       fjs.parentNode.insertBefore(js, fjs);
-     }(document, 'script', 'facebook-jssdk'));
-  </script>
